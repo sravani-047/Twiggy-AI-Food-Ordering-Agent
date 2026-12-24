@@ -1,0 +1,6 @@
+{
+  "name": "Twiggy – AI Food Ordering Agent",
+  "description": "AI-powered food ordering platform with Genie assistant, Commerce API, Streamable HTTP MCP server, and live cart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
